@@ -12,6 +12,9 @@
   button:disabled { opacity: .5; }
   .post { background: #fff; border-radius: 10px; padding: 14px; margin-top: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
   small, .hint { color: #666; }
+  .btn-yellow{background:#FFD500;border:none;padding:13px 26px;border-radius:50px;font-size:15px;font-weight:500;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none;display:inline-block;}
+
+  .btn-yellow:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(255,213,0,.4);}
 </style>
 </head>
 <body>
@@ -23,7 +26,8 @@ HuyenIELTS sẽ không nêu tên, không lộ chuyện riêng tư của ai. Bài
 
   <form id="form">
     <textarea id="message" maxlength="500" required placeholder="Write your confession..."></textarea>
-    <button id="send">Post anonymously</button>
+    <button id="send" class="btn-yellow" style="background-color:#1C1C2E; text-color:white" >Post anonymously</button>
+	  <a  href="Index.html" class="btn-yellow" >Về Trang chủ</a>
     <p id="status" class="hint" role="status"></p>
   </form>
 
